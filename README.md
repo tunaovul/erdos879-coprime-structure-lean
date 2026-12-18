@@ -5,7 +5,7 @@ A complete Lean 4 proof, checked by Lean's kernel, of a structure theorem for th
 every maximum-sum pairwise coprime subset of $\{1, \dots, n\}$ has at most one prime factor $p$
 with $p^2 \le n$. Competitive programmers have used this structure since at least 2016 (Project
 Euler 355, BZOJ 3308) and have described it as unproved. The first part of #879 (how close the
-maximum sum comes to $\sum_{p<n} p + n\pi(\sqrt n)$) is open, and this repository does not
+maximum sum comes to $\sum_{p< n} p + n\pi(\sqrt n)$) is open, and this repository does not
 address it.
 
 ## The theorem
